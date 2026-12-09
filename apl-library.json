@@ -1,20 +1,20 @@
 {
-  "name": "static3",
-  "package": "static3",
-  "version": "1.0.0",
-  "title": "مكتبة static3 — مكتبة static للغة APL للغة APL",
-  "description": "مكتبة static للغة APL. كلمات عربية للغة APL تلف حزمة static.",
-  "entry": "static3_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "static3"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "static3"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-static3"
+ "name": "static3",
+ "package": "static3",
+ "version": "1.0.0",
+ "title": "مكتبة static3 للغة APL",
+ "description": "مكتبة static للغة APL. كلمات عربية للغة APL تلف حزمة static.",
+ "entry": "static3_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "static3"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "static3"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-static3"
 }
